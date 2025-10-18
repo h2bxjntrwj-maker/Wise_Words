@@ -1,0 +1,269 @@
+
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мъдри думи — Официална страница на книгата</title>
+  <meta name="description" content="„Мъдри думи“ — представяне на книгата, откъс, отзиви и сигурна покупка.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:,">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Мъдри думи",
+    "author": { "@type": "Person", "name": "Автор (пример)" },
+    "bookFormat": "https://schema.org/Paperback",
+    "image": "assets/wise_words_book_cover_restored.pdf",
+    "description": "Вдъхновяваща книга с мисли и уроци за ежедневието.",
+    "offers": {
+      "@type": "Offer",
+      "price": "24.90",
+      "priceCurrency": "BGN",
+      "availability": "https://schema.org/InStock",
+      "url": ""
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Мъдри думи</a>
+      <nav class="nav">
+        <a href="#about">За книгата</a>
+        <a href="#preview">Преглед</a>
+        <a href="#reviews">Отзиви</a>
+        <a href="#buy">Купи</a>
+      </nav>
+      <button class="cart-btn" id="openCart" aria-label="Отвори количката">
+        🛒 <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Отключи силата на добрите истории.</h1>
+          <p class="lead">
+            „Мъдри думи“ събира кратки, запомнящи се уроци за по-смислен живот.
+            Прекрасен подарък — и още по-добър навик.
+          </p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#buy">Купи сега</a>
+            <a class="btn" href="#preview">Прегледай откъс</a>
+          </div>
+          <ul class="badges">
+            <li>🚚 Доставка до 2–3 дни (пример)</li>
+            <li>🔒 Сигурно плащане (демо)</li>
+            <li>↩️ 30 дни връщане (демо)</li>
+          </ul>
+        </div>
+        <div class="hero-media" aria-label="Корица на книгата">
+          <div class="book-mockup">
+            <object data="assets/wise_words_book_cover_restored.pdf#page=1&zoom=200" type="application/pdf" aria-label="Корица (PDF)">
+              <p>Прегледът на корицата изисква PDF поддръжка. <a href="assets/wise_words_book_cover_restored.pdf" download>Свали PDF</a></p>
+            </object>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container two-col">
+        <div>
+          <h2>За книгата</h2>
+          <p>
+            Това е примерна страница за представяне и продажба на книга.
+            Текстовете тук са шаблонни и може да ги замените с реалните си описания.
+          </p>
+          <ul class="keypoints">
+            <li>240 страници, меко тяло (пример)</li>
+            <li>Размер 140 × 210 мм</li>
+            <li>ISBN: 000-0-00-000000-0</li>
+          </ul>
+        </div>
+        <aside class="aside">
+          <div class="stat">
+            <div class="stat-num">4.9/5</div>
+            <div class="stat-label">Средна оценка</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">10k+</div>
+            <div class="stat-label">читатели</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="preview" class="section alt">
+      <div class="container">
+        <h2>Прегледай откъс</h2>
+        <p>Отвори примерна глава в браузъра или свали за по-късно.</p>
+        <div class="preview-box">
+          <object data="assets/sample-chapter.pdf#page=1&zoom=150" type="application/pdf" class="preview-object">
+            <p>Вашият браузър не показва PDF. <a href="assets/sample-chapter.pdf" download>Свали откъса</a>.</p>
+          </object>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <div class="container">
+        <h2>Отзиви</h2>
+        <div class="reviews">
+          <article class="review">
+            <p>„Книга, към която ще се връщам често.“</p>
+            <span class="author">— Читател 1</span>
+          </article>
+          <article class="review">
+            <p>„Приятна, лека и в същото време дълбока.“</p>
+            <span class="author">— Читател 2</span>
+          </article>
+          <article class="review">
+            <p>„Идеалният подарък: смисъл, опакован красиво.“</p>
+            <span class="author">— Читател 3</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="buy" class="section highlight">
+      <div class="container buy-grid">
+        <div class="buy-copy">
+          <h2>Купи „Мъдри думи“</h2>
+          <p class="lead">Избери формат и количество. Цената се пресмята автоматично.</p>
+          <form id="buyForm" class="buy-form" autocomplete="on">
+            <label for="format">Формат</label>
+            <select id="format" name="format">
+              <option value="ebook" data-price="9.90">Електронно издание (PDF/ePub) — 9.90 лв.</option>
+              <option value="paperback" data-price="24.90">Меко тяло — 24.90 лв.</option>
+              <option value="bundle" data-price="29.90">Пакет (книга + eBook) — 29.90 лв.</option>
+            </select>
+
+            <div class="qty-row">
+              <label for="qty">Брой</label>
+              <input id="qty" name="qty" type="number" min="1" value="1">
+            </div>
+
+            <div class="price-row">
+              <span>Общо:</span>
+              <strong id="totalPrice">9.90 лв.</strong>
+            </div>
+
+            <button type="button" class="btn primary" id="addToCart">Добави в количката</button>
+            <p class="micro">Това е демонстрационен сайт — плащането е симулирано.</p>
+          </form>
+        </div>
+
+        <div class="buy-side">
+          <div class="feature">
+            <h3>Какво получаваш</h3>
+            <ul>
+              <li>Качествена печатна версия или удобен eBook</li>
+              <li>Бърза доставка с проследяване (демо)</li>
+              <li>Електронна фактура (демо)</li>
+            </ul>
+          </div>
+          <div class="download">
+            <a class="btn" href="assets/wise_words_book_cover_restored.pdf" download>Свали корица (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Мъдри думи</strong><br>
+        Демонстрационен сайт за продажба на книга.
+      </div>
+      <div>
+        <a href="#about">За книгата</a><br>
+        <a href="#buy">Купи</a><br>
+        <a href="#" id="openCheckout">Директна покупка</a>
+      </div>
+      <div class="micro">
+        © <span id="year"></span> Всички права запазени.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <aside class="cart" id="cart">
+    <div class="cart-head">
+      <h3>Количка</h3>
+      <button id="closeCart" aria-label="Затвори">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-foot">
+      <div class="cart-total">
+        <span>Общо:</span>
+        <strong id="cartTotal">0.00 лв.</strong>
+      </div>
+      <button class="btn primary" id="goCheckout">Към плащане</button>
+    </div>
+  </aside>
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <!-- Checkout Modal (mock) -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" hidden>
+    <div class="modal-inner">
+      <div class="modal-head">
+        <h3 id="checkoutTitle">Завършване на поръчката</h3>
+        <button id="closeCheckout" aria-label="Затвори">✕</button>
+      </div>
+      <form id="checkoutForm" class="checkout-form">
+        <div class="grid">
+          <div>
+            <label for="name">Име и фамилия</label>
+            <input id="name" name="name" required>
+          </div>
+          <div>
+            <label for="email">Имейл</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+        </div>
+        <label for="address">Адрес за доставка</label>
+        <input id="address" name="address" placeholder="ул., №, град, пощ. код" required>
+
+        <div class="grid">
+          <div>
+            <label for="city">Град</label>
+            <input id="city" name="city" required>
+          </div>
+          <div>
+            <label for="postcode">Пощенски код</label>
+            <input id="postcode" name="postcode" required pattern="\d{4}">
+          </div>
+        </div>
+
+        <label for="payment">Метод на плащане</label>
+        <select id="payment" name="payment" required>
+          <option value="card">Банкова карта (симулация)</option>
+          <option value="cod">Наложен платеж (демо)</option>
+        </select>
+
+        <div class="agree">
+          <input type="checkbox" id="agree" required>
+          <label for="agree">Съгласен/на съм с общите условия (демо)</label>
+        </div>
+
+        <button class="btn primary" type="submit">Потвърди поръчката</button>
+        <p class="micro">Плащането тук е само демонстрация; няма реална транзакция.</p>
+      </form>
+
+      <div id="orderResult" class="order-result" hidden></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
